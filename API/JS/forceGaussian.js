@@ -3,7 +3,7 @@
   function injectSVG() {
     // Create the SVG element as a string
     var svgElement = `
-      <svg xmlns=\"http://www.w3.org/2000/svg\">
+      <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"0\" height=\"0\" aria-hidden=\"true\">
         <filter id=\"frost-high\" color-interpolation-filters=\"sRGB\">
           <feGaussianBlur in=\"SourceGraphic\" stdDeviation=\"100\"/>
         </filter>

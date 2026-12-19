@@ -1,0 +1,57 @@
+#toolkit.desktop {
+    background: none;
+
+    .title {
+        color: var(--pri);
+        font-size: 32px;
+        margin-bottom: 6px;
+    }
+
+    .toolkitDescription {
+        color: var(--txt2);
+        font-size: 14px;
+        letter-spacing: 0;
+        margin-bottom: 18px;
+    }
+
+    .toolkitContent {
+        width: 100%;
+        display: flex;
+        gap: 8px;
+
+        .card {
+            position: relative;
+            background: var(--bg2);
+            padding: 12px;
+            flex: 1;
+            height: 80px;
+            transition: var(--F1);
+
+            &:hover {
+                background: var(--pri2);
+            }
+
+            .cardTitle {
+                position: absolute;
+                display: flex;
+                flex-direction: column;
+                bottom: 12px;
+
+                h1 {
+                    font-size: 20px;
+                }
+                h2 {
+                    font-size: 12px;
+                    color: var(--txt2);
+                }
+            }
+            .cardNum {
+                position: absolute;
+                top: 12px;
+                right: 12px;
+                font-size: 12px;
+                color: var(--txt2);
+            }
+        }
+    }
+}

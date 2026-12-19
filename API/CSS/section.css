@@ -5,7 +5,16 @@
        width: 1200px;
 
        .title {
-              margin-bottom: 12px
+              margin-bottom: 12px;
+              color: var(--pri);
+              font-size: 32px;
+              margin-bottom: 6px;
+       }
+       .description {
+              color: var(--txt2);
+              font-size: 14px;
+              letter-spacing: 0;
+              margin-bottom: 18px;
        }
 }
 .section-sec {
